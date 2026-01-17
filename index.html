@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adrián Rovira | Web Developer</title>
+    <style>
+        /* --- VARIABLES & RESET --- */
+        :root {
+            --bg-color: #0f172a; /* Azul oscuro moderno */
+            --text-color: #e2e8f0;
+            --accent-color: #38bdf8; /* Azul cyan brillante */
+            --card-bg: #1e293b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        
+        body { background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; }
+
+        /* --- LAYOUT --- */
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        section { padding: 60px 0; }
+
+        /* --- HEADER --- */
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+        .logo { font-weight: bold; font-size: 1.5rem; color: var(--accent-color); }
+        nav ul { display: flex; gap: 20px; }
+        nav a:hover { color: var(--accent-color); }
+
+        /* --- HERO --- */
+        .hero { text-align: center; padding: 100px 0; }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero h2 { font-size: 1.5rem; color: var(--accent-color); font-weight: normal; margin-bottom: 20px; }
+        .btn { display: inline-block; padding: 10px 25px; background: var(--accent-color); color: var(--bg-color); border-radius: 5px; font-weight: bold; }
+        .btn:hover { opacity: 0.9; transform: translateY(-2px); }
+
+        /* --- GRID DE PROYECTOS --- */
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 30px; }
+        .card { background: var(--card-bg); padding: 20px; border-radius: 10px; border: 1px solid #334155; }
+        .card h3 { color: var(--accent-color); margin-bottom: 10px; }
+        .tech-tag { font-size: 0.8rem; background: #334155; padding: 2px 8px; border-radius: 4px; margin-right: 5px; }
+
+        /* --- FOOTER --- */
+        footer { text-align: center; padding: 20px; border-top: 1px solid #334155; margin-top: 40px; font-size: 0.9rem; color: #94a3b8; }
+        /* --- NUEVOS ESTILOS PARA SKILLS --- */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-category h3 {
+            font-size: 1.1rem;
+            color: #94a3b8; /* Gris azulado para el título */
+            margin-bottom: 15px;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-badge {
+            background-color: #1e293b;
+            color: #e2e8f0;
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid #334155;
+            display: flex;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        /* Efecto Hover: Se ilumina al pasar el ratón */
+        .skill-badge:hover {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Opcional: Colores específicos para imitar tu imagen si quisieras */
+        .skill-badge.hot { border-color: #f59e0b; color: #fff; } /* Java/JS/HTML */
+        .skill-badge.cool { border-color: #3b82f6; color: #fff; } /* CSS/TS/React/Docker */
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">&lt;AdriánRovira /&gt;</div>
+            <nav>
+                <ul>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <h1>Hola, soy Adrián Rovira</h1>
+            <h2>Full Stack Developer en formación</h2>
+            <p>Estudiante de 2º de DAW apasionado por crear soluciones web eficientes y escalables.</p>
+            <br>
+            <a href="#contacto" class="btn">Contáctame</a>
+        </section>
+
+        <section id="proyectos">
+            <h2>🚀 Mis Proyectos</h2>
+            <br>
+            <h4> Actualmente estoy trabajando en ellos, pronto se subirá contenido</h4>
+            <div class="projects-grid">
+                <!--<article class="card">
+                    <h3>Gestor de Inventario (PHP)</h3>
+                    <p>Aplicación MVC desarrollada en clase para gestión de stocks.</p>
+                    <br>
+                    <span class="tech-tag">PHP</span> <span class="tech-tag">MySQL</span> <span class="tech-tag">Bootstrap</span>
+                    <br><br>
+                    <a href="#">Ver en GitHub →</a>
+                </article>
+
+                <article class="card">
+                    <h3>API RESTful con Java</h3>
+                    <p>Backend para una tienda online con autenticación JWT.</p>
+                    <br>
+                    <span class="tech-tag">Java Spring</span> <span class="tech-tag">PostgreSQL</span>
+                    <br><br>
+                    <a href="#">Ver en GitHub →</a>
+                </article>-->
+            </div>
+        </section>
+
+        <section id="skills">
+        <h2>🛠 Tecnologías y Herramientas</h2>
+        <p style="margin-bottom: 30px; max-width: 600px;">
+            Stack tecnológico actual enfocado en desarrollo Full Stack y automatización.
+        </p>
+
+        <div class="skills-container">
+            
+            <div class="skill-category">
+                <h3>Frontend</h3>
+                <div class="skill-list">
+                    <span class="skill-badge">HTML5</span>
+                    <span class="skill-badge">CSS3</span>
+                    <span class="skill-badge">JavaScript</span>
+                    <span class="skill-badge">TypeScript</span>
+                    <span class="skill-badge">Angular</span>
+                    <span class="skill-badge">AngularJS</span>
+                    <span class="skill-badge">React</span>
+                    <span class="skill-badge">Bootstrap</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Backend</h3>
+                <div class="skill-list">
+                    <span class="skill-badge hot">Java</span>
+                    <span class="skill-badge">PHP</span>
+                    <span class="skill-badge">Python</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Data & DevOps</h3>
+                <div class="skill-list">
+                    <span class="skill-badge cool">MySQL</span>
+                    <span class="skill-badge">MariaDB</span>
+                    <span class="skill-badge ">Docker</span>
+                    <span class="skill-badge">Bash Script</span>
+                    <span class="skill-badge">PowerShell</span>
+                    <span class="skill-badge">Windows Terminal</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Herramientas Creativas</h3>
+                <div class="skill-list">
+                    <span class="skill-badge">Adobe Lightroom</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+        <section id="contacto" style="text-align: center;">
+            <h2>📬 Hablemos</h2>
+            <p>Estoy buscando oportunidades para mis prácticas FCT o proyectos Junior.</p>
+            <br>
+            <button onclick="copiarCorreo()" class="btn" style="cursor: pointer; border: none; font-size: 1rem;">
+                📋 Copiar mi Email
+            </button>
+            <p id="mensaje-copia" style="font-size: 0.8rem; color: #38bdf8; opacity: 0; transition: 0.3s; margin-top: 5px;">
+                ¡Email copiado al portapapeles!
+            </p>            
+            <br>
+            <br>
+            <a href="https://www.linkedin.com/in/adrián-rovira-gonzález-647811260/">LinkedIn</a> | 
+            <a href="https://github.com/Adryy86">GitHub</a>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Adrián Rovira González. Creado desde cero.</p>
+        </footer>
+    </div>
+    <script>
+    function copiarCorreo() {
+        const email = "adrianrovira86@gmail.com";
+        navigator.clipboard.writeText(email).then(() => {
+            // Feedback visual para el usuario
+            const msg = document.getElementById("mensaje-copia");
+            msg.style.opacity = "1";
+            setTimeout(() => { msg.style.opacity = "0"; }, 2000);
+        });
+    }
+    </script>
+</body>
+</html>
